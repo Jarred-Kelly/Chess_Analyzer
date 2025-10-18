@@ -1,0 +1,1111 @@
+2025-09-12 17:41:01.998 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:02.016 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:02.219 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:02.222 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:02.428 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:02.434 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:02.636 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:02.640 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:02.844 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:02.854 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:03.061 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:03.064 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:03.269 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:03.272 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:03.475 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:03.478 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:03.681 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:03.684 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:03.897 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:03.900 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:04.111 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:04.113 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:04.319 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:04.322 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:04.529 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:04.532 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:04.738 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:04.742 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:04.946 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:04.950 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:05.153 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:05.159 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:05.366 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:05.371 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:05.580 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:05.587 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:05.796 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:05.800 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:06.004 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:06.008 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:06.212 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:06.215 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:06.420 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:06.423 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:06.630 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:06.636 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:06.847 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:06.854 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:07.062 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:07.069 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:07.274 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:07.281 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:07.488 | ERROR    | app.engine.auto_worker:run:114 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 93, in run
+    fen, conf = self.reader.squares_to_fen(squares)
+                │    │      │              └ [array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), array([], shape=(0, 0, 3), dtype=uint8), a...
+                │    │      └ <function PieceReader.squares_to_fen at 0x000002147C32AA20>
+                │    └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+                └ <app.engine.auto_worker.AutoWorker(0x2147cd28800) at 0x000002147CA53100>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 141, in squares_to_fen
+    lab, sc = self.classify_square(sq)
+              │    │               └ array([], shape=(0, 0, 3), dtype=uint8)
+              │    └ <function PieceReader.classify_square at 0x000002147C32A480>
+              └ <app.vision.piece_reader.PieceReader object at 0x000002147FC0D310>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 123, in classify_square
+    f = _prep(crop)
+        │     └ array([], shape=(0, 0, 3), dtype=uint8)
+        └ <function _prep at 0x000002145DF09440>
+
+  File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\vision\piece_reader.py", line 21, in _prep
+    g = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY)
+        │   │        │    │   └ 6
+        │   │        │    └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+        │   │        └ array([], shape=(0, 0, 3), dtype=uint8)
+        │   └ <built-in function cvtColor>
+        └ <module 'cv2' from 'C:\\Users\\Jarred\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\cv2\\__init__.py'>
+
+cv2.error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 17:41:07.495 | ERROR    | app.engine.analysis_manager:_on_worker_error:93 - Auto worker error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cv::cvtColor'
+
+2025-09-12 20:51:12.327 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:12.331 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:12.562 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:12.564 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:12.790 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:12.792 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:13.028 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:13.030 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:13.269 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:13.271 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:13.544 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:13.547 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:13.776 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:13.777 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:14.018 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:14.020 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:14.255 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:14.256 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:14.494 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:14.496 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:14.728 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:14.729 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:14.968 | ERROR    | app.engine.auto_worker:run:148 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 125, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1a2a1194640) at 0x000001A2A23B3480>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:51:14.969 | ERROR    | app.engine.analysis_manager:_on_worker_error:138 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:17.290 | ERROR    | app.engine.auto_worker:run:153 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 130, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1ed6cdef080) at 0x000001ED4E453600>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:17.293 | ERROR    | app.engine.analysis_manager:_on_worker_error:141 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:17.530 | ERROR    | app.engine.auto_worker:run:153 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 130, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1ed6cdef080) at 0x000001ED4E453600>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:17.531 | ERROR    | app.engine.analysis_manager:_on_worker_error:141 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:17.772 | ERROR    | app.engine.auto_worker:run:153 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 130, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1ed6cdef080) at 0x000001ED4E453600>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:17.773 | ERROR    | app.engine.analysis_manager:_on_worker_error:141 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:18.041 | ERROR    | app.engine.auto_worker:run:153 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 130, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1ed6cdef080) at 0x000001ED4E453600>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:18.045 | ERROR    | app.engine.analysis_manager:_on_worker_error:141 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:18.277 | ERROR    | app.engine.auto_worker:run:153 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 130, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1ed6cdef080) at 0x000001ED4E453600>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:18.278 | ERROR    | app.engine.analysis_manager:_on_worker_error:141 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:18.507 | ERROR    | app.engine.auto_worker:run:153 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 130, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1ed6cdef080) at 0x000001ED4E453600>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:18.508 | ERROR    | app.engine.analysis_manager:_on_worker_error:141 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:18.740 | ERROR    | app.engine.auto_worker:run:153 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 130, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1ed6cdef080) at 0x000001ED4E453600>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:18.741 | ERROR    | app.engine.analysis_manager:_on_worker_error:141 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:18.982 | ERROR    | app.engine.auto_worker:run:153 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 130, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1ed6cdef080) at 0x000001ED4E453600>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:18.983 | ERROR    | app.engine.analysis_manager:_on_worker_error:141 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:19.249 | ERROR    | app.engine.auto_worker:run:153 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 130, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1ed6cdef080) at 0x000001ED4E453600>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:19.251 | ERROR    | app.engine.analysis_manager:_on_worker_error:141 - Auto worker error: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:19.481 | ERROR    | app.engine.auto_worker:run:153 - Auto worker loop error
+Traceback (most recent call last):
+
+> File "C:\Users\Jarred\Desktop\ChessAnalyzer\app\engine\auto_worker.py", line 130, in run
+    side_to_move = _infer_side_to_move(getattr(self, "_last_pieces", None), pieces)
+                                               │                            └ ['r', 'n', '.', '.', '.', 'r', 'k', '.', 'p', 'p', 'P', '.', '.', 'p', 'p', 'p', '.', '.', '.', '.', '.', '.', '.', '.', 'P',...
+                                               └ <app.engine.auto_worker.AutoWorker(0x1ed6cdef080) at 0x000001ED4E453600>
+
+NameError: name '_infer_side_to_move' is not defined
+2025-09-12 20:56:19.482 | ERROR    | app.engine.analysis_manager:_on_worker_error:141 - Auto worker error: name '_infer_side_to_move' is not defined

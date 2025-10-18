@@ -1,0 +1,20 @@
+[project]
+name = "chess-overlay-mvp"
+version = "0.2.0"
+description = "Windows overlay for chess analysis and auto-play using Stockfish"
+requires-python = ">=3.11"
+readme = "README.md"
+authors = [{name="You"}]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+select = ["E","F","I","UP","B","C4","SIM","RUF"]
+ignore = []
+target-version = "py311"
+
+[tool.pytest.ini_options]
+addopts = "-q"
